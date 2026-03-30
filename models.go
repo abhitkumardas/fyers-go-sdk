@@ -234,7 +234,7 @@ type OrderRequest struct {
 	OfflineOrder bool    `json:"offlineOrder"`
 	StopLoss     float64 `json:"stopLoss"`
 	TakeProfit   float64 `json:"takeProfit"`
-	OrderTag     string  `json:"orderTag"`
+	OrderTag     string  `json:"orderTag,omitempty"`
 	IsSliceOrder bool    `json:"isSliceOrder,omitempty"`
 }
 
@@ -244,7 +244,7 @@ type OrderResponse struct {
 }
 
 type MultiLegOrderRequest struct {
-	OrderTag     string `json:"orderTag"`
+	OrderTag     string `json:"orderTag,omitempty"`
 	ProductType  string `json:"productType"`
 	OfflineOrder bool   `json:"offlineOrder"`
 	OrderType    string `json:"orderType"`
